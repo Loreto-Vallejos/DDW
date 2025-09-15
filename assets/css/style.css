@@ -1,0 +1,617 @@
+/*Reset CSS*/
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contenedor{
+    width:75%;
+    margin:0 auto;
+    justify-content: center;
+}
+
+.h1-home{
+    font-family: "Work Sans", serif;
+    font-size: 18px;
+    color: #FFC915;
+    font-weight: 400;
+    text-transform: uppercase; /*Para cambiar a mayúsculas*/
+    display: flex;
+    justify-content: end;
+}
+
+
+.h1-ddw{
+    font-family: "Work Sans", serif;
+    font-size: 60px;
+    color: white;
+    font-weight: 700;
+    display: flex;
+    justify-content:center; 
+}
+
+
+
+
+.p-de-home{
+    font-family: "Work Sans", serif;
+    font-size: 60px;
+    font-weight: 700;
+    display: flex;
+    justify-content:end;
+
+}  
+
+.p-ddw{
+    font-family: "Work Sans", serif;
+    font-size: 16px;
+    font-weight: 400; 
+    padding:100px;
+    
+    
+}
+.h3-ddw{
+    font-family: "Work Sans", serif;
+    font-size: 35px;
+    font-weight: 700; 
+    padding: 100px;
+    
+}
+
+.color-diplomado{
+    color:#F5004C;
+}
+  
+
+.color-duocuc{
+    color:#FFC915;
+}
+
+
+.fondo-header{
+    background-color:#000000;
+    padding: 30px;
+    
+}
+
+header nav{
+
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+header nav .logo{
+
+    height: 28px;
+
+}
+
+header nav ul{
+
+    display: flex;
+    justify-content: space-between;
+    width:90%;
+    list-style-type: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    color:white;  
+    font-family: "Work Sans", serif;
+    font-weight: 400;
+}
+
+.boton-nav{
+    
+    font-family: "Work Sans", serif;
+    font-size: 16px;
+    font-weight: 400;
+    color:white;
+    background-color: black;
+    border-color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-color: white;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+} 
+
+a:hover{
+    color:#9c9b9b;
+}
+
+a:visited{
+    color:whitesmoke;
+}
+
+
+.caja-hero{
+    background-image: url(../img/jpg/bg-hero.jpg);
+    background-size:cover;
+    width: 100%;
+    padding: 300px;
+    color: white;
+    
+}
+
+.caja-hero-ddw{
+    background-image: url(../img/jpg/bg-hero.jpg);
+    background-size:cover;
+    width: 100%;
+    padding: 200px;
+    color: white;
+    
+}
+
+.diplo{   
+    font-size: 60px;
+    font-weight: 700;
+    display: flex;
+    justify-content: end;
+    color:#F5004C;
+
+}
+.duoc{
+    font-size: 60px;
+    font-weight: 700;
+    display: flex;
+    justify-content: end;
+    color:#FFC915;
+    
+}
+
+.boton-home{
+    font-family: "Work Sans", serif;
+    font-size: 16px;
+    font-weight: 700;
+    color:white;
+    background-color: #F5004C;
+    border-color: white;
+    padding: 14px;
+    width: 247px;
+    height: 51px;
+    float: right;
+    display: flex;
+    justify-content:center;
+    text-decoration: none;
+    border-color: white;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+ 
+}
+
+.contenedor-video{
+    display: grid;
+    grid-template-columns: 500px 500px;
+    grid-template-rows: 300px;
+    gap: 200px;
+    
+
+}
+
+.contenedor-video-ddw{
+
+    display: flex;
+    justify-content:center;
+    margin:1cap;
+    border-radius: 10px;;
+    
+
+}
+.h2-galeria-ddw{
+    display:flex;
+    justify-content: center;
+    font-family: "Work Sans", serif;
+    font-size: 50px;
+    color:black;
+    font-weight: 700;
+    padding:100px;
+
+}
+.galeria-ddw{
+    
+    display:grid;
+    grid-template-columns: 278px 278px 278px 278px;
+    grid-template-rows: 278px 278px;
+    gap:20px;
+    justify-content:center;
+}
+
+
+
+
+.caja-diplomado{
+    background-color: white;
+    padding: 300px;
+    font-family: "Work Sans", serif;
+    font-weight: 400;
+
+}
+.caja-diplomado h2{
+    font-size: 60px;
+    color:black;
+    font-weight: 700;
+    
+}
+.caja-diplomado video{
+    border-radius: 10px;
+    
+}
+
+.caja-diplomado p{
+    font-size: 16px;
+    color:black;
+    font-weight: 400;
+    display: flex;
+    justify-content: start;
+}
+
+
+.caja-css{
+    background-color: #F5004C;
+    color: white;
+    padding: 150px;
+    font-family: "Work Sans", serif;
+    
+}
+        
+    
+    
+
+.caja-css h2{
+    font-family: "Work Sans", serif;
+    font-weight: 700;
+    font-size: 50px;
+    color:white;
+    display: flex;
+    justify-content: center;
+
+   
+
+}
+
+
+.contenedor-gris{
+    background-color: #191919;
+    padding: 40px;
+    margin: 20px;
+    width: 30%; 
+    height: 30%;   
+    border-radius: 10px;
+    display:inline-block;
+}
+
+
+.contenedor-gris-ddw{
+    background-color: #191919;
+    padding: 40px;
+    margin: 30px;
+    margin-left:130px;
+    width: 15%;            
+    border-radius: 10px;    
+    display:inline-block;
+    justify-content: center;
+        
+    
+}
+.caja-css-ddw{
+    background-color: white;
+    padding: 0;
+    
+   
+    
+}  
+.caja-css-ddw h2{
+    font-family: "Work Sans", serif;
+    font-weight: 700;
+    font-size: 50px;
+    color:black;
+    display: flex;
+    justify-content: center;
+    padding:100px;
+   
+
+}
+
+.caja-css-ddw h3{
+    font-family: "Work Sans", serif;
+    font-weight: 700;
+    font-size: 35px;
+    color:white;
+    margin-top:50px;
+    
+
+
+}
+
+
+.caja-colores-h2{
+
+    display:flex;
+    justify-content: center;
+    font-family: "Work Sans", serif;
+    font-size: 50px;
+    color:black;
+    font-weight: 700;
+    margin-top: 100px;
+    margin-bottom:100px;
+
+}
+
+.caja-colores{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    padding:150px;
+    
+}
+
+.caja-colores p{
+    font-family: "Work Sans", serif;
+    font-weight: 400;
+    font-size: 14px;
+
+}
+
+.caja-colores img{
+    border-color: black;
+    border-radius: 10px;
+    border-width: 1px;
+    border-style: solid;
+    
+}
+
+
+.caja-galeria h2{
+    display:flex;
+    justify-content: center;
+    font-family: "Work Sans", serif;
+    font-size: 50px;
+    color:black;
+    font-weight: 700;
+    padding:10px;
+
+}
+
+
+.caja{
+   margin: 0px; 
+   padding: 0%;
+   box-sizing: border-box;
+
+}
+.caja-grid{
+    
+    border-radius: 0%;
+    padding: 0px;
+    overflow: hidden;
+    
+}
+
+.caja-grid img{
+    
+    width: 100%;
+    border-radius:10px;
+      
+
+}
+.contenedor-grid{
+    display: grid;
+    grid-template-columns: 400px 400px 400px 400px;
+    grid-template-rows: 400px 400px;
+    gap: 20px;
+    margin:100px;
+}
+
+
+.item-1{
+
+    grid-row-start: 1;
+    grid-row-end: 3;
+    color: white;
+      
+}
+
+@font-face{
+    font-family: "biko" ;
+    src: url(../fonts/biko-font-optimizada/biko_regular-webfont.woff);
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: "biko" ;
+    src: url(../fonts/biko-font-optimizada/biko_bold-webfont.woff);
+    font-weight:700;
+    font-style: bold;    
+}
+
+.caja-font-face{
+    background-color: white;
+    padding:200px;
+    margin: 0;
+    
+}
+
+.caja-font-face h2{
+
+    font-family: "biko";
+    font-weight: 700;
+    font-size:50px ;
+    display: flex;
+    justify-content: center;
+}
+
+.caja-font-face h3{
+    font-family: "biko";
+    font-weight: 700;
+    font-size: 35px;
+    display: flex;
+    justify-content: left;
+}
+
+.caja-font-face h4{
+    font-family: "biko";
+    font-weight: 400;
+    font-size:35px;
+    display: flex;
+    justify-content: left;
+}
+
+.caja-font-face p{
+    font-family: "biko";
+    font-weight: 400;
+    font-size: 22px;
+}
+
+
+.caja-contacto h2{
+    font-family: "Work Sans", serif;
+    font-size: 50px;
+    color:black;
+    font-weight: 700;    
+    display:flex;
+    justify-content:center;
+
+} 
+
+
+.caja-contacto{
+    background-color: white;
+    display:flex;
+    justify-content: space-between;
+    padding: 4rem;
+    
+}
+ 
+
+.caja-contacto form{
+
+    font-family: "Work Sans", serif;
+    font-size: 16px;
+    color:black;
+    font-weight: 400;
+    display:flex;
+    flex-direction:column;
+    width:40%;
+    margin:0 auto;
+    gap:1rem;
+    
+    
+}
+.caja-contacto form textarea{
+
+    font-family: "Work Sans", serif;
+    font-size: 16px;
+    color:black;
+    font-weight: 400;
+    height: 10rem;
+    resize: none;
+    border-radius: 5px;
+    padding:1rem;
+    border-color: rgb(179, 178, 178);
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    width: 572px;
+  
+}
+.caja-contacto input{
+    font-family: "Work Sans", serif;
+    font-size: 16px;
+    color:black;
+    border-radius: 5px;
+    padding:1rem;
+    border-color: rgb(179, 178, 178);
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    width: 572px;
+    
+}
+
+.boton-submit{    
+    font-family: "Work Sans", serif;
+    text-transform: uppercase; 
+    font-size: 16px;
+    font-weight: 700;   
+    padding: 0px;
+    width: 572px;
+    height: 74px;    
+    justify-content:center;
+    text-decoration: none;    
+    border-radius: 10px;
+    background-color: #F5004C;
+    color:white;
+    
+
+}
+
+.boton-submit :hover{
+    font-family: "Work Sans", serif;
+    text-transform: uppercase; 
+    font-size: 16px;
+    font-weight: 700;   
+    padding: 0px;
+    width: 572px;
+    height: 74px;    
+    justify-content:center;
+    text-decoration: none; 
+    background-color: #f5004ec6;
+    color:white;
+
+}
+
+
+.stiky{
+    float: right;
+    padding:200px;
+}
+
+
+.estilos-footer{
+    color: rgb(247, 242, 242);
+    background-color: #191919;
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Work Sans", serif;
+    font-weight: 400;
+    font-size: 16px;
+
+}
+
+@media (max-width: 768px) {
+
+nav{
+    resize:50%;
+}
+
+header h1 h2 p ul li{
+       
+    resize:50%;
+}
+main{
+    
+    resize:50%;
+}
+body{
+    
+    resize:50%;
+}
+
+h1 h2 h3 h4 p img a iframe{
+    
+    resize:50%;
+    
+}
+footer{
+    
+    resize:50%;
+}
+}
